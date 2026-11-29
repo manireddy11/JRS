@@ -1,16 +1,38 @@
-# 100% Local 1.3M-Ready Cold-Start Recruitment Platform
+# JRS — Job Recommendation System
 
+**A privacy-first, explainable recruitment platform powered by local AI.**
 
+<div align="center">
 
 # JRS — Job Recommendation System
 
 **A privacy-first, explainable recruitment platform powered by local AI.**
 
-[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![Next.js](https://img.shields.io/badge/Next.js-Frontend-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-5C2D91)](https://github.com/facebookresearch/faiss)
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org)
+<!-- Frontend -->
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)](https://nextjs.org)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 
+<!-- Backend -->
+[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)](https://fastapi.tiangolo.com)
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python)](https://python.org)
+
+<!-- Databases & Search -->
+[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite)](https://sqlite.org)
+[![FTS5](https://img.shields.io/badge/SQLite-FTS5-003B57)](https://sqlite.org/fts5.html)
+[![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-5C2D91)](https://github.com/facebookresearch/faiss)
+[![BM25](https://img.shields.io/badge/BM25-Lexical_Retrieval-orange)](https://en.wikipedia.org/wiki/Okapi_BM25)
+
+<!-- AI & Knowledge Graph -->
+[![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-Embeddings-00A67E)](https://sbert.net)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co)
+[![NetworkX](https://img.shields.io/badge/NetworkX-Knowledge_Graph-3776AB)](https://networkx.org)
+
+<!-- Processing & Data -->
+[![PyPDF](https://img.shields.io/badge/PyPDF-PDF_Processing-red)](https://pypdf.readthedocs.io)
+[![python-docx](https://img.shields.io/badge/python--docx-DOCX_Processing-185ABD)](https://python-docx.readthedocs.io)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Dataset_Integration-20BEFF?logo=kaggle)](https://www.kaggle.com)
+
+</div>
 **BM25 Retrieval · FAISS Embeddings · Knowledge Graph · 3-DB Storage · Zero Cloud APIs**
 
 </div>
