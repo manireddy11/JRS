@@ -1,35 +1,16 @@
-# 100% Local 1.3M-Ready Cold-Start Recruitment Platform - VERIFIED
-
-## Status: ALL TESTS PASSED ✅
+# Local 1.3M-Ready Cold-Start Recruitment Platform - VERIFIED
 
 
 
-<div align="center">
-
-  # JRS
-  **A brief one-line description of what your project does.**
-
-  <br />
-
-  <img src="./Screenshot%202026-11-29%20214324.png" alt="JRS Hero Preview 1" width="85%" />
-
-  <br /><br />
-
-  <img src="./Screenshot%202026-11-29%20214346.png" alt="JRS Hero Preview 2" width="85%" />
-
-</div>
+ <img src="https://github.com" alt="JRS Preview 1" width="85%" />
 
 
 
 <div align="center">
 
-  # JRS
-  **A brief one-line description of what your project does.**
 
 
-## Features
-* Feature 1
-* Feature 2
+
 
 
 The complete platform runs end-to-end on localhost with **zero cloud, zero LLM APIs, zero Vercel**. All functional requirements verified.
@@ -51,6 +32,10 @@ The complete platform runs end-to-end on localhost with **zero cloud, zero LLM A
 | **Streaming Kaggle 3-CSV importer** | `--limit 5000` / `--limit 0` working; early-exit streaming; FAISS checkpoint every 25 batches |
 | **Hermetic end-to-end tests** | Pass regardless of prior Kaggle ingestion; use temp SQLite + FAISS store |
 | **Frontend build** | `npm run build` succeeds; Next.js 15.5.29; 0 vulnerabilities after `npm install` |
+
+
+<img src="https://github.com" alt="JRS Preview 1" width="85%" />
+
 
 ---
 
