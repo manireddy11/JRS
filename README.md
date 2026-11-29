@@ -1,9 +1,6 @@
 # 100% Local 1.3M-Ready Cold-Start Recruitment Platform
 
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/manireddy11/JRS/main/Screenshot%202026-11-29%20214324.png" alt="Recruitment AI Platform Dashboard" width="49%" />
-<img src="https://raw.githubusercontent.com/manireddy11/JRS/main/Screenshot%202026-11-29%20214346.png" alt="Recruitment AI Match Results" width="49%" />
 
 # JRS — Job Recommendation System
 
@@ -20,6 +17,23 @@
 
 > Everything runs locally using **FastAPI** + **Next.js (React)**. JRS matches fresh resumes against
 > 1.3M+ Kaggle LinkedIn job descriptions without sending candidate data to a cloud service.
+
+
+<div align="center">
+
+  # JRS
+  **A brief one-line description of what your project does.**
+
+  <br />
+
+  <img src="./Screenshot%202026-11-29%20214324.png" alt="JRS Hero Preview 1" width="85%" />
+
+  <br /><br />
+
+  <img src="./Screenshot%202026-11-29%20214346.png" alt="JRS Hero Preview 2" width="85%" />
+
+</div>
+
 
 ## Architecture
 
