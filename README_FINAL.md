@@ -2,6 +2,29 @@
 
 ## Status: ALL TESTS PASSED ✅
 
+
+<div align="center">
+
+  # JRS
+  **A brief one-line description of what your project does.**
+
+  <br />
+
+  <img src="https://githubusercontent.com" alt="JRS Hero Preview 1" width="85%" />
+
+  <br /><br />
+
+  <img src="https://githubusercontent.com" alt="JRS Hero Preview 2" width="85%" />
+
+</div>
+
+---
+
+## Features
+* Feature 1
+* Feature 2
+
+
 The complete platform runs end-to-end on localhost with **zero cloud, zero LLM APIs, zero Vercel**. All functional requirements verified.
 
 ---
