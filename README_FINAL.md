@@ -2,11 +2,8 @@
 
 
 
- <img src="https://github.com" alt="JRS Preview 1" width="85%" />
+<img src="https://github.com" alt="JRS Preview 2" width="85%" />
 
-
-
-<div align="center">
 
 
 
@@ -34,7 +31,8 @@ The complete platform runs end-to-end on localhost with **zero cloud, zero LLM A
 | **Frontend build** | `npm run build` succeeds; Next.js 15.5.29; 0 vulnerabilities after `npm install` |
 
 
-<img src="https://github.com" alt="JRS Preview 1" width="85%" />
+<img src="./Screenshot%202026-11-29%20214346.png" alt="JRS Preview 2" width="85%" />
+
 
 
 ---
