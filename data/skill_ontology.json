@@ -1,0 +1,2284 @@
+{
+  "SWE_GO": {
+    "canonical_id": "SWE_GO",
+    "canonical_name": "Go (Golang)",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Golang",
+      "Go microservices",
+      "Go backend services",
+      "Go concurrency"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_RUST",
+        "weight": 0.72
+      },
+      {
+        "target_id": "SWE_NODE",
+        "weight": 0.58
+      }
+    ]
+  },
+  "SWE_RUST": {
+    "canonical_id": "SWE_RUST",
+    "canonical_name": "Rust",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Rust systems programming",
+      "Rust async services",
+      "Cargo/Tokio"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_CPP",
+        "weight": 0.78
+      },
+      {
+        "target_id": "SWE_GO",
+        "weight": 0.7
+      }
+    ]
+  },
+  "SWE_K8S": {
+    "canonical_id": "SWE_K8S",
+    "canonical_name": "Kubernetes",
+    "domain": "software_engineering",
+    "synonyms": [
+      "K8s",
+      "container orchestration",
+      "EKS/GKE clusters",
+      "Kubernetes operator management"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_TERRAFORM",
+        "weight": 0.65
+      },
+      {
+        "target_id": "SWE_LINUX",
+        "weight": 0.6
+      }
+    ]
+  },
+  "SWE_KAFKA": {
+    "canonical_id": "SWE_KAFKA",
+    "canonical_name": "Apache Kafka",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Kafka streaming",
+      "event-driven messaging",
+      "Confluent Kafka",
+      "distributed log queues"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_GRPC",
+        "weight": 0.55
+      },
+      {
+        "target_id": "SWE_POSTGRES",
+        "weight": 0.45
+      }
+    ]
+  },
+  "SWE_POSTGRES": {
+    "canonical_id": "SWE_POSTGRES",
+    "canonical_name": "PostgreSQL",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Postgres",
+      "relational DB tuning",
+      "SQL query optimization",
+      "PostgreSQL sharding"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_KAFKA",
+        "weight": 0.4
+      },
+      {
+        "target_id": "SWE_GRAPHQL",
+        "weight": 0.45
+      }
+    ]
+  },
+  "SWE_GRPC": {
+    "canonical_id": "SWE_GRPC",
+    "canonical_name": "gRPC",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Protocol Buffers",
+      "Protobuf RPC",
+      "high-performance RPC services"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_GRAPHQL",
+        "weight": 0.62
+      },
+      {
+        "target_id": "SWE_GO",
+        "weight": 0.55
+      }
+    ]
+  },
+  "SWE_TERRAFORM": {
+    "canonical_id": "SWE_TERRAFORM",
+    "canonical_name": "Terraform",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Infrastructure as Code",
+      "IaC provisioning",
+      "OpenTofu/Terraform modules"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_AWS",
+        "weight": 0.7
+      },
+      {
+        "target_id": "SWE_K8S",
+        "weight": 0.65
+      }
+    ]
+  },
+  "SWE_AWS": {
+    "canonical_id": "SWE_AWS",
+    "canonical_name": "AWS Cloud",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Amazon Web Services",
+      "AWS architecture",
+      "EC2/ECS/Lambda infrastructure"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_TERRAFORM",
+        "weight": 0.68
+      },
+      {
+        "target_id": "SWE_K8S",
+        "weight": 0.62
+      }
+    ]
+  },
+  "SWE_TS": {
+    "canonical_id": "SWE_TS",
+    "canonical_name": "TypeScript",
+    "domain": "software_engineering",
+    "synonyms": [
+      "TS",
+      "strongly-typed JavaScript",
+      "TypeScript strict mode"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_NODE",
+        "weight": 0.8
+      },
+      {
+        "target_id": "SWE_REACT",
+        "weight": 0.72
+      }
+    ]
+  },
+  "SWE_REACT": {
+    "canonical_id": "SWE_REACT",
+    "canonical_name": "React",
+    "domain": "software_engineering",
+    "synonyms": [
+      "React.js",
+      "React Hooks & Suspense",
+      "modern SPA development"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_NEXTJS",
+        "weight": 0.85
+      },
+      {
+        "target_id": "SWE_TS",
+        "weight": 0.72
+      }
+    ]
+  },
+  "SWE_NEXTJS": {
+    "canonical_id": "SWE_NEXTJS",
+    "canonical_name": "Next.js",
+    "domain": "software_engineering",
+    "synonyms": [
+      "SSR React",
+      "Next.js App Router",
+      "server-rendered web apps"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_REACT",
+        "weight": 0.85
+      },
+      {
+        "target_id": "SWE_WEBPERF",
+        "weight": 0.68
+      }
+    ]
+  },
+  "SWE_GRAPHQL": {
+    "canonical_id": "SWE_GRAPHQL",
+    "canonical_name": "GraphQL",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Apollo GraphQL",
+      "federated API schemas",
+      "GraphQL resolvers"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_GRPC",
+        "weight": 0.62
+      },
+      {
+        "target_id": "SWE_TS",
+        "weight": 0.55
+      }
+    ]
+  },
+  "SWE_WEBPERF": {
+    "canonical_id": "SWE_WEBPERF",
+    "canonical_name": "Web Performance",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Core Web Vitals optimization",
+      "frontend bundle profiling",
+      "browser rendering perf"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_NEXTJS",
+        "weight": 0.68
+      },
+      {
+        "target_id": "SWE_REACT",
+        "weight": 0.65
+      }
+    ]
+  },
+  "SWE_CYPRESS": {
+    "canonical_id": "SWE_CYPRESS",
+    "canonical_name": "Cypress E2E Testing",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Playwright/Cypress",
+      "automated UI testing",
+      "browser test suites"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_TS",
+        "weight": 0.6
+      },
+      {
+        "target_id": "SWE_DESIGN_SYS",
+        "weight": 0.5
+      }
+    ]
+  },
+  "SWE_DESIGN_SYS": {
+    "canonical_id": "SWE_DESIGN_SYS",
+    "canonical_name": "Design Systems",
+    "domain": "software_engineering",
+    "synonyms": [
+      "UI component libraries",
+      "WCAG accessibility",
+      "Storybook design tokens"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_REACT",
+        "weight": 0.7
+      },
+      {
+        "target_id": "SWE_WEBPERF",
+        "weight": 0.55
+      }
+    ]
+  },
+  "SWE_NODE": {
+    "canonical_id": "SWE_NODE",
+    "canonical_name": "Node.js",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Express/Fastify backend",
+      "JavaScript server runtime",
+      "Node APIs"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_TS",
+        "weight": 0.8
+      },
+      {
+        "target_id": "SWE_GO",
+        "weight": 0.58
+      }
+    ]
+  },
+  "SWE_CPP": {
+    "canonical_id": "SWE_CPP",
+    "canonical_name": "C++",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Modern C++17/20",
+      "low-latency C++",
+      "systems C/C++"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_RUST",
+        "weight": 0.78
+      },
+      {
+        "target_id": "SWE_RTOS",
+        "weight": 0.7
+      }
+    ]
+  },
+  "SWE_RTOS": {
+    "canonical_id": "SWE_RTOS",
+    "canonical_name": "RTOS",
+    "domain": "software_engineering",
+    "synonyms": [
+      "FreeRTOS",
+      "real-time operating systems",
+      "deterministic embedded scheduling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_EMBLINUX",
+        "weight": 0.75
+      },
+      {
+        "target_id": "SWE_CPP",
+        "weight": 0.7
+      }
+    ]
+  },
+  "SWE_EMBLINUX": {
+    "canonical_id": "SWE_EMBLINUX",
+    "canonical_name": "Embedded Linux",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Linux kernel drivers",
+      "board bring-up",
+      "embedded POSIX systems"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_YOCTO",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SWE_LINUX",
+        "weight": 0.76
+      }
+    ]
+  },
+  "SWE_CANBUS": {
+    "canonical_id": "SWE_CANBUS",
+    "canonical_name": "CAN Bus Protocols",
+    "domain": "software_engineering",
+    "synonyms": [
+      "automotive CAN/LIN",
+      "embedded serial comms",
+      "J1939 telemetry"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_RTOS",
+        "weight": 0.68
+      },
+      {
+        "target_id": "SWE_JTAG",
+        "weight": 0.6
+      }
+    ]
+  },
+  "SWE_YOCTO": {
+    "canonical_id": "SWE_YOCTO",
+    "canonical_name": "Yocto Project",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Buildroot/Yocto",
+      "custom embedded Linux images",
+      "BitBake recipes"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_EMBLINUX",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SWE_LINUX",
+        "weight": 0.7
+      }
+    ]
+  },
+  "SWE_FPGA": {
+    "canonical_id": "SWE_FPGA",
+    "canonical_name": "FPGA / Verilog",
+    "domain": "software_engineering",
+    "synonyms": [
+      "VHDL/Verilog RTL",
+      "hardware acceleration",
+      "FPGA synthesis"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_CPP",
+        "weight": 0.55
+      },
+      {
+        "target_id": "SWE_JTAG",
+        "weight": 0.65
+      }
+    ]
+  },
+  "SWE_JTAG": {
+    "canonical_id": "SWE_JTAG",
+    "canonical_name": "Hardware Bring-up & JTAG",
+    "domain": "software_engineering",
+    "synonyms": [
+      "JTAG/SWD debugging",
+      "oscilloscope validation",
+      "board-level diagnostics"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_RTOS",
+        "weight": 0.64
+      },
+      {
+        "target_id": "SWE_CANBUS",
+        "weight": 0.6
+      }
+    ]
+  },
+  "SWE_PROMETHEUS": {
+    "canonical_id": "SWE_PROMETHEUS",
+    "canonical_name": "Prometheus & Observability",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Grafana/Prometheus",
+      "OpenTelemetry tracing",
+      "SLI/SLO monitoring"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_K8S",
+        "weight": 0.65
+      },
+      {
+        "target_id": "SWE_LINUX",
+        "weight": 0.6
+      }
+    ]
+  },
+  "SWE_LINUX": {
+    "canonical_id": "SWE_LINUX",
+    "canonical_name": "Linux Systems Administration",
+    "domain": "software_engineering",
+    "synonyms": [
+      "RHEL/Ubuntu internals",
+      "systemd & kernel tuning",
+      "Bash/eBPF diagnostics"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_EMBLINUX",
+        "weight": 0.76
+      },
+      {
+        "target_id": "SWE_K8S",
+        "weight": 0.6
+      }
+    ]
+  },
+  "SWE_CICD": {
+    "canonical_id": "SWE_CICD",
+    "canonical_name": "CI/CD Automation",
+    "domain": "software_engineering",
+    "synonyms": [
+      "GitHub Actions",
+      "GitLab CI pipelines",
+      "ArgoCD GitOps"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_TERRAFORM",
+        "weight": 0.66
+      },
+      {
+        "target_id": "SWE_K8S",
+        "weight": 0.64
+      }
+    ]
+  },
+  "SWE_SECURITY": {
+    "canonical_id": "SWE_SECURITY",
+    "canonical_name": "Cloud Security & IAM",
+    "domain": "software_engineering",
+    "synonyms": [
+      "Zero-trust IAM",
+      "SOC2 infrastructure hardening",
+      "container vulnerability scanning"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SWE_AWS",
+        "weight": 0.65
+      },
+      {
+        "target_id": "SWE_LINUX",
+        "weight": 0.6
+      }
+    ]
+  },
+  "HC_ICU": {
+    "canonical_id": "HC_ICU",
+    "canonical_name": "Critical Care / ICU Nursing",
+    "domain": "healthcare",
+    "synonyms": [
+      "Intensive Care Unit management",
+      "high-acuity bedside care",
+      "MICU/SICU nursing"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_TRIAGE",
+        "weight": 0.78
+      },
+      {
+        "target_id": "HC_HEMO",
+        "weight": 0.8
+      }
+    ]
+  },
+  "HC_VENT": {
+    "canonical_id": "HC_VENT",
+    "canonical_name": "Mechanical Ventilation",
+    "domain": "healthcare",
+    "synonyms": [
+      "ventilator management",
+      "respiratory airway support",
+      "intubated patient care"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_ICU",
+        "weight": 0.82
+      },
+      {
+        "target_id": "HC_ACLS",
+        "weight": 0.72
+      }
+    ]
+  },
+  "HC_ACLS": {
+    "canonical_id": "HC_ACLS",
+    "canonical_name": "ACLS / Code Response",
+    "domain": "healthcare",
+    "synonyms": [
+      "Advanced Cardiac Life Support",
+      "rapid response resuscitation",
+      "emergency cardiac protocols"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_TRIAGE",
+        "weight": 0.76
+      },
+      {
+        "target_id": "HC_ICU",
+        "weight": 0.75
+      }
+    ]
+  },
+  "HC_HEMO": {
+    "canonical_id": "HC_HEMO",
+    "canonical_name": "Hemodynamic Monitoring",
+    "domain": "healthcare",
+    "synonyms": [
+      "arterial line monitoring",
+      "vasopressor titration",
+      "Swan-Ganz / cardiac output tracking"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_ICU",
+        "weight": 0.82
+      },
+      {
+        "target_id": "HC_VENT",
+        "weight": 0.74
+      }
+    ]
+  },
+  "HC_EPIC": {
+    "canonical_id": "HC_EPIC",
+    "canonical_name": "Epic EHR",
+    "domain": "healthcare",
+    "synonyms": [
+      "Epic Systems",
+      "electronic health record charting",
+      "Cerner/Epic clinical workflows"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_EPIC_CLARITY",
+        "weight": 0.72
+      },
+      {
+        "target_id": "HC_CARE_COORD",
+        "weight": 0.6
+      }
+    ]
+  },
+  "HC_TRIAGE": {
+    "canonical_id": "HC_TRIAGE",
+    "canonical_name": "Clinical Triage & Assessment",
+    "domain": "healthcare",
+    "synonyms": [
+      "acute patient triage",
+      "emergency severity index",
+      "rapid physical assessment"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_ICU",
+        "weight": 0.76
+      },
+      {
+        "target_id": "HC_CHRONIC",
+        "weight": 0.65
+      }
+    ]
+  },
+  "HC_FHIR": {
+    "canonical_id": "HC_FHIR",
+    "canonical_name": "HL7 FHIR Interoperability",
+    "domain": "healthcare",
+    "synonyms": [
+      "FHIR R4 APIs",
+      "HL7 v2 messaging",
+      "EHR health data exchange"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_SNOMED",
+        "weight": 0.74
+      },
+      {
+        "target_id": "HC_EPIC_CLARITY",
+        "weight": 0.7
+      }
+    ]
+  },
+  "HC_EPIC_CLARITY": {
+    "canonical_id": "HC_EPIC_CLARITY",
+    "canonical_name": "Epic Clarity & Caboodle",
+    "domain": "healthcare",
+    "synonyms": [
+      "EHR reporting databases",
+      "clinical data warehousing",
+      "Epic SQL extracts"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_SQL_HC",
+        "weight": 0.82
+      },
+      {
+        "target_id": "HC_FHIR",
+        "weight": 0.7
+      }
+    ]
+  },
+  "HC_SNOMED": {
+    "canonical_id": "HC_SNOMED",
+    "canonical_name": "Clinical Terminologies (SNOMED/LOINC)",
+    "domain": "healthcare",
+    "synonyms": [
+      "SNOMED CT mapping",
+      "LOINC/RxNorm coding",
+      "medical ontology curation"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_ICD10",
+        "weight": 0.75
+      },
+      {
+        "target_id": "HC_FHIR",
+        "weight": 0.74
+      }
+    ]
+  },
+  "HC_HIPAA": {
+    "canonical_id": "HC_HIPAA",
+    "canonical_name": "HIPAA & Healthcare Compliance",
+    "domain": "healthcare",
+    "synonyms": [
+      "PHI privacy governance",
+      "HITECH regulatory compliance",
+      "healthcare audit controls"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_GCP",
+        "weight": 0.65
+      },
+      {
+        "target_id": "HC_FDA",
+        "weight": 0.62
+      }
+    ]
+  },
+  "HC_CDS": {
+    "canonical_id": "HC_CDS",
+    "canonical_name": "Clinical Decision Support",
+    "domain": "healthcare",
+    "synonyms": [
+      "EHR best-practice alerts",
+      "order-set optimization",
+      "clinical workflow informatics"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_EPIC_CLARITY",
+        "weight": 0.72
+      },
+      {
+        "target_id": "HC_EPIC",
+        "weight": 0.7
+      }
+    ]
+  },
+  "HC_SQL_HC": {
+    "canonical_id": "HC_SQL_HC",
+    "canonical_name": "Healthcare SQL & Analytics",
+    "domain": "healthcare",
+    "synonyms": [
+      "clinical SQL querying",
+      "population health analytics",
+      "HEDIS data modeling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_EPIC_CLARITY",
+        "weight": 0.82
+      },
+      {
+        "target_id": "HC_BIOSTAT",
+        "weight": 0.68
+      }
+    ]
+  },
+  "HC_CHRONIC": {
+    "canonical_id": "HC_CHRONIC",
+    "canonical_name": "Chronic Disease Management",
+    "domain": "healthcare",
+    "synonyms": [
+      "diabetes/hypertension panel care",
+      "longitudinal ambulatory care",
+      "complex care management"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_CARE_COORD",
+        "weight": 0.8
+      },
+      {
+        "target_id": "HC_PREVENT",
+        "weight": 0.78
+      }
+    ]
+  },
+  "HC_TELEHEALTH": {
+    "canonical_id": "HC_TELEHEALTH",
+    "canonical_name": "Telehealth Delivery",
+    "domain": "healthcare",
+    "synonyms": [
+      "virtual care consultations",
+      "remote patient monitoring",
+      "digital clinic triage"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_CARE_COORD",
+        "weight": 0.72
+      },
+      {
+        "target_id": "HC_CHRONIC",
+        "weight": 0.7
+      }
+    ]
+  },
+  "HC_CARE_COORD": {
+    "canonical_id": "HC_CARE_COORD",
+    "canonical_name": "Care Coordination",
+    "domain": "healthcare",
+    "synonyms": [
+      "transitions of care",
+      "discharge planning",
+      "multidisciplinary case management"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_CHRONIC",
+        "weight": 0.8
+      },
+      {
+        "target_id": "HC_PREVENT",
+        "weight": 0.74
+      }
+    ]
+  },
+  "HC_ICD10": {
+    "canonical_id": "HC_ICD10",
+    "canonical_name": "ICD-10 & CPT Coding",
+    "domain": "healthcare",
+    "synonyms": [
+      "clinical documentation integrity",
+      "HCC risk adjustment coding",
+      "medical billing compliance"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_SNOMED",
+        "weight": 0.75
+      },
+      {
+        "target_id": "HC_HIPAA",
+        "weight": 0.62
+      }
+    ]
+  },
+  "HC_PREVENT": {
+    "canonical_id": "HC_PREVENT",
+    "canonical_name": "Preventive Medicine & Screening",
+    "domain": "healthcare",
+    "synonyms": [
+      "immunization programs",
+      "HEDIS quality closure",
+      "population wellness"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_CHRONIC",
+        "weight": 0.78
+      },
+      {
+        "target_id": "HC_CARE_COORD",
+        "weight": 0.74
+      }
+    ]
+  },
+  "HC_GCP": {
+    "canonical_id": "HC_GCP",
+    "canonical_name": "ICH-GCP Compliance",
+    "domain": "healthcare",
+    "synonyms": [
+      "Good Clinical Practice",
+      "clinical trial site monitoring",
+      "IRB regulatory adherence"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_PROTOCOLS",
+        "weight": 0.82
+      },
+      {
+        "target_id": "HC_FDA",
+        "weight": 0.76
+      }
+    ]
+  },
+  "HC_PROTOCOLS": {
+    "canonical_id": "HC_PROTOCOLS",
+    "canonical_name": "Phase II/III Trial Protocols",
+    "domain": "healthcare",
+    "synonyms": [
+      "clinical study execution",
+      "protocol deviation management",
+      "patient recruitment operations"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_GCP",
+        "weight": 0.82
+      },
+      {
+        "target_id": "HC_EDC",
+        "weight": 0.74
+      }
+    ]
+  },
+  "HC_EDC": {
+    "canonical_id": "HC_EDC",
+    "canonical_name": "EDC Systems (Medidata Rave)",
+    "domain": "healthcare",
+    "synonyms": [
+      "Electronic Data Capture",
+      "clinical data management",
+      "Veeva Vault eTMF"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_PROTOCOLS",
+        "weight": 0.74
+      },
+      {
+        "target_id": "HC_BIOSTAT",
+        "weight": 0.65
+      }
+    ]
+  },
+  "HC_FDA": {
+    "canonical_id": "HC_FDA",
+    "canonical_name": "FDA Regulatory Submissions",
+    "domain": "healthcare",
+    "synonyms": [
+      "IND/NDA dossiers",
+      "21 CFR Part 11",
+      "regulatory affairs auditing"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_GCP",
+        "weight": 0.78
+      },
+      {
+        "target_id": "HC_HIPAA",
+        "weight": 0.64
+      }
+    ]
+  },
+  "HC_BIOSTAT": {
+    "canonical_id": "HC_BIOSTAT",
+    "canonical_name": "Biostatistics & Clinical Data",
+    "domain": "healthcare",
+    "synonyms": [
+      "survival analysis",
+      "SAS/R clinical trial stats",
+      "CDISC SDTM datasets"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "HC_SQL_HC",
+        "weight": 0.68
+      },
+      {
+        "target_id": "HC_EDC",
+        "weight": 0.66
+      }
+    ]
+  },
+  "FIN_DCF": {
+    "canonical_id": "FIN_DCF",
+    "canonical_name": "DCF Valuation",
+    "domain": "finance",
+    "synonyms": [
+      "discounted cash flow modeling",
+      "intrinsic enterprise valuation",
+      "three-statement valuation"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_LBO",
+        "weight": 0.84
+      },
+      {
+        "target_id": "FIN_FORECAST",
+        "weight": 0.72
+      }
+    ]
+  },
+  "FIN_LBO": {
+    "canonical_id": "FIN_LBO",
+    "canonical_name": "LBO Modeling",
+    "domain": "finance",
+    "synonyms": [
+      "leveraged buyout models",
+      "debt waterfall structuring",
+      "private equity returns modeling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_DCF",
+        "weight": 0.84
+      },
+      {
+        "target_id": "FIN_CAPMKT",
+        "weight": 0.74
+      }
+    ]
+  },
+  "FIN_MA_DD": {
+    "canonical_id": "FIN_MA_DD",
+    "canonical_name": "M&A Due Diligence",
+    "domain": "finance",
+    "synonyms": [
+      "quality of earnings review",
+      "buy-side/sell-side diligence",
+      "transaction advisory"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_DCF",
+        "weight": 0.76
+      },
+      {
+        "target_id": "FIN_AUDIT",
+        "weight": 0.65
+      }
+    ]
+  },
+  "FIN_BLOOMBERG": {
+    "canonical_id": "FIN_BLOOMBERG",
+    "canonical_name": "Bloomberg & Capital IQ",
+    "domain": "finance",
+    "synonyms": [
+      "Bloomberg Terminal",
+      "FactSet/CapIQ comps",
+      "market multiples screening"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_CAPMKT",
+        "weight": 0.75
+      },
+      {
+        "target_id": "FIN_DERIV",
+        "weight": 0.64
+      }
+    ]
+  },
+  "FIN_CAPMKT": {
+    "canonical_id": "FIN_CAPMKT",
+    "canonical_name": "Capital Markets & Deal Execution",
+    "domain": "finance",
+    "synonyms": [
+      "equity/debt syndication",
+      "IPO & M&A pitchbooks",
+      "transaction structuring"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_LBO",
+        "weight": 0.74
+      },
+      {
+        "target_id": "FIN_MA_DD",
+        "weight": 0.76
+      }
+    ]
+  },
+  "FIN_FORECAST": {
+    "canonical_id": "FIN_FORECAST",
+    "canonical_name": "Financial Forecasting & AOP",
+    "domain": "finance",
+    "synonyms": [
+      "rolling 12-month forecasts",
+      "annual operating plans",
+      "driver-based FP&A modeling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_VARIANCE",
+        "weight": 0.85
+      },
+      {
+        "target_id": "FIN_DCF",
+        "weight": 0.72
+      }
+    ]
+  },
+  "FIN_VARIANCE": {
+    "canonical_id": "FIN_VARIANCE",
+    "canonical_name": "Budget vs. Actual Variance Analysis",
+    "domain": "finance",
+    "synonyms": [
+      "P&L variance commentary",
+      "gross margin bridge analysis",
+      "monthly close reviews"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_FORECAST",
+        "weight": 0.85
+      },
+      {
+        "target_id": "FIN_EXEC_REP",
+        "weight": 0.76
+      }
+    ]
+  },
+  "FIN_NETSUITE": {
+    "canonical_id": "FIN_NETSUITE",
+    "canonical_name": "NetSuite / SAP ERP",
+    "domain": "finance",
+    "synonyms": [
+      "ERP financial systems",
+      "Anaplan/Adaptive Planning",
+      "general ledger automation"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_WORKIVA",
+        "weight": 0.68
+      },
+      {
+        "target_id": "FIN_VARIANCE",
+        "weight": 0.65
+      }
+    ]
+  },
+  "FIN_SAAS_ECON": {
+    "canonical_id": "FIN_SAAS_ECON",
+    "canonical_name": "Unit Economics & Cohort Modeling",
+    "domain": "finance",
+    "synonyms": [
+      "LTV/CAC modeling",
+      "ARR retention waterfalls",
+      "SaaS P&L analytics"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_FORECAST",
+        "weight": 0.78
+      },
+      {
+        "target_id": "FIN_SQL_FIN",
+        "weight": 0.65
+      }
+    ]
+  },
+  "FIN_EXEC_REP": {
+    "canonical_id": "FIN_EXEC_REP",
+    "canonical_name": "CFO & Board Financial Reporting",
+    "domain": "finance",
+    "synonyms": [
+      "executive financial decks",
+      "board audit packages",
+      "KPI storytelling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_VARIANCE",
+        "weight": 0.76
+      },
+      {
+        "target_id": "FIN_CAPMKT",
+        "weight": 0.66
+      }
+    ]
+  },
+  "FIN_VAR": {
+    "canonical_id": "FIN_VAR",
+    "canonical_name": "Value-at-Risk (VaR) Modeling",
+    "domain": "finance",
+    "synonyms": [
+      "market risk VaR",
+      "expected shortfall modeling",
+      "tail-risk stress testing"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_MONTECARLO",
+        "weight": 0.84
+      },
+      {
+        "target_id": "FIN_BASEL",
+        "weight": 0.78
+      }
+    ]
+  },
+  "FIN_MONTECARLO": {
+    "canonical_id": "FIN_MONTECARLO",
+    "canonical_name": "Monte Carlo Simulation",
+    "domain": "finance",
+    "synonyms": [
+      "stochastic risk simulation",
+      "credit loss distributions",
+      "scenario stress engines"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_VAR",
+        "weight": 0.84
+      },
+      {
+        "target_id": "FIN_PY_QUANT",
+        "weight": 0.8
+      }
+    ]
+  },
+  "FIN_BASEL": {
+    "canonical_id": "FIN_BASEL",
+    "canonical_name": "Basel III / CCAR Regulatory Risk",
+    "domain": "finance",
+    "synonyms": [
+      "capital adequacy frameworks",
+      "FRTB compliance",
+      "regulatory stress testing"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_VAR",
+        "weight": 0.78
+      },
+      {
+        "target_id": "FIN_SOX",
+        "weight": 0.58
+      }
+    ]
+  },
+  "FIN_DERIV": {
+    "canonical_id": "FIN_DERIV",
+    "canonical_name": "Derivatives Pricing & Greeks",
+    "domain": "finance",
+    "synonyms": [
+      "options/swaps valuation",
+      "fixed income duration/convexity",
+      "hedging analytics"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_VAR",
+        "weight": 0.76
+      },
+      {
+        "target_id": "FIN_BLOOMBERG",
+        "weight": 0.68
+      }
+    ]
+  },
+  "FIN_PY_QUANT": {
+    "canonical_id": "FIN_PY_QUANT",
+    "canonical_name": "Python / R Quantitative Finance",
+    "domain": "finance",
+    "synonyms": [
+      "QuantLib Python",
+      "pandas/NumPy time-series",
+      "statistical risk scripting"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_MONTECARLO",
+        "weight": 0.8
+      },
+      {
+        "target_id": "FIN_SQL_FIN",
+        "weight": 0.72
+      }
+    ]
+  },
+  "FIN_GAAP": {
+    "canonical_id": "FIN_GAAP",
+    "canonical_name": "US GAAP & IFRS Accounting",
+    "domain": "finance",
+    "synonyms": [
+      "ASC 606/842 technical accounting",
+      "financial statement consolidation",
+      "GAAP compliance"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_SOX",
+        "weight": 0.8
+      },
+      {
+        "target_id": "FIN_AUDIT",
+        "weight": 0.84
+      }
+    ]
+  },
+  "FIN_SOX": {
+    "canonical_id": "FIN_SOX",
+    "canonical_name": "SOX 404 Internal Controls",
+    "domain": "finance",
+    "synonyms": [
+      "internal control testing",
+      "ITGC/business-process walkthroughs",
+      "remediation governance"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_AUDIT",
+        "weight": 0.86
+      },
+      {
+        "target_id": "FIN_GAAP",
+        "weight": 0.8
+      }
+    ]
+  },
+  "FIN_AUDIT": {
+    "canonical_id": "FIN_AUDIT",
+    "canonical_name": "External & Internal Audit",
+    "domain": "finance",
+    "synonyms": [
+      "Big-4 audit coordination",
+      "substantive testing",
+      "risk-based audit planning"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_SOX",
+        "weight": 0.86
+      },
+      {
+        "target_id": "FIN_GAAP",
+        "weight": 0.84
+      }
+    ]
+  },
+  "FIN_TAX": {
+    "canonical_id": "FIN_TAX",
+    "canonical_name": "Corporate Tax Provisioning",
+    "domain": "finance",
+    "synonyms": [
+      "ASC 740 tax accounting",
+      "multi-state tax compliance",
+      "transfer pricing analysis"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_GAAP",
+        "weight": 0.74
+      },
+      {
+        "target_id": "FIN_AUDIT",
+        "weight": 0.68
+      }
+    ]
+  },
+  "FIN_WORKIVA": {
+    "canonical_id": "FIN_WORKIVA",
+    "canonical_name": "SEC Reporting & Workiva",
+    "domain": "finance",
+    "synonyms": [
+      "10-K/10-Q XBRL filing",
+      "Workiva Wdesk",
+      "disclosure committee prep"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_GAAP",
+        "weight": 0.76
+      },
+      {
+        "target_id": "FIN_NETSUITE",
+        "weight": 0.68
+      }
+    ]
+  },
+  "FIN_EXCEL": {
+    "canonical_id": "FIN_EXCEL",
+    "canonical_name": "Advanced Excel / VBA",
+    "domain": "finance",
+    "synonyms": [
+      "financial modeling in Excel",
+      "Power Query & macros",
+      "sensitivity tables"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_FORECAST",
+        "weight": 0.7
+      },
+      {
+        "target_id": "FIN_DCF",
+        "weight": 0.68
+      }
+    ]
+  },
+  "FIN_SQL_FIN": {
+    "canonical_id": "FIN_SQL_FIN",
+    "canonical_name": "Financial SQL & BI",
+    "domain": "finance",
+    "synonyms": [
+      "Snowflake/SQL financial queries",
+      "Tableau/Power BI finance dashboards"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "FIN_PY_QUANT",
+        "weight": 0.72
+      },
+      {
+        "target_id": "FIN_SAAS_ECON",
+        "weight": 0.68
+      }
+    ]
+  },
+  "ML_PYTORCH": {
+    "canonical_id": "ML_PYTORCH",
+    "canonical_name": "PyTorch",
+    "domain": "ai_ml",
+    "synonyms": [
+      "PyTorch deep learning",
+      "TensorFlow/PyTorch modeling",
+      "neural network training"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_TRANSFORMERS",
+        "weight": 0.8
+      },
+      {
+        "target_id": "ML_CV",
+        "weight": 0.78
+      }
+    ]
+  },
+  "ML_TRANSFORMERS": {
+    "canonical_id": "ML_TRANSFORMERS",
+    "canonical_name": "Transformers & LLMs",
+    "domain": "ai_ml",
+    "synonyms": [
+      "Hugging Face Transformers",
+      "LLM fine-tuning",
+      "LoRA/PEFT adaptation"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_PYTORCH",
+        "weight": 0.8
+      },
+      {
+        "target_id": "ML_RLHF",
+        "weight": 0.82
+      }
+    ]
+  },
+  "ML_VLLM": {
+    "canonical_id": "ML_VLLM",
+    "canonical_name": "vLLM / LLM Inference Serving",
+    "domain": "ai_ml",
+    "synonyms": [
+      "TensorRT-LLM",
+      "continuous batching",
+      "quantized LLM serving"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_TENSORRT",
+        "weight": 0.78
+      },
+      {
+        "target_id": "ML_CUDA",
+        "weight": 0.74
+      }
+    ]
+  },
+  "ML_RLHF": {
+    "canonical_id": "ML_RLHF",
+    "canonical_name": "RLHF / DPO Alignment",
+    "domain": "ai_ml",
+    "synonyms": [
+      "preference optimization",
+      "instruction tuning",
+      "reward modeling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_TRANSFORMERS",
+        "weight": 0.82
+      },
+      {
+        "target_id": "ML_EVALS",
+        "weight": 0.75
+      }
+    ]
+  },
+  "ML_RAG": {
+    "canonical_id": "ML_RAG",
+    "canonical_name": "RAG & Hybrid Retrieval",
+    "domain": "ai_ml",
+    "synonyms": [
+      "dense-sparse search",
+      "ColBERT/BGE embeddings",
+      "semantic reranking"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_TWOTOWER",
+        "weight": 0.82
+      },
+      {
+        "target_id": "ML_LTR",
+        "weight": 0.76
+      }
+    ]
+  },
+  "ML_CUDA": {
+    "canonical_id": "ML_CUDA",
+    "canonical_name": "CUDA & GPU Optimization",
+    "domain": "ai_ml",
+    "synonyms": [
+      "Triton kernels",
+      "GPU memory profiling",
+      "FlashAttention optimization"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_VLLM",
+        "weight": 0.74
+      },
+      {
+        "target_id": "ML_TENSORRT",
+        "weight": 0.78
+      }
+    ]
+  },
+  "ML_DIST_TRAIN": {
+    "canonical_id": "ML_DIST_TRAIN",
+    "canonical_name": "Distributed Training (FSDP/DeepSpeed)",
+    "domain": "ai_ml",
+    "synonyms": [
+      "multi-node GPU training",
+      "ZeRO/FSDP parallelism",
+      "Megatron-LM"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_PYTORCH",
+        "weight": 0.78
+      },
+      {
+        "target_id": "ML_RAY",
+        "weight": 0.72
+      }
+    ]
+  },
+  "ML_EVALS": {
+    "canonical_id": "ML_EVALS",
+    "canonical_name": "LLM & Model Evaluation",
+    "domain": "ai_ml",
+    "synonyms": [
+      "automated eval harnesses",
+      "faithfulness metrics",
+      "offline-online correlation"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_ABTEST",
+        "weight": 0.76
+      },
+      {
+        "target_id": "ML_RAG",
+        "weight": 0.72
+      }
+    ]
+  },
+  "ML_CV": {
+    "canonical_id": "ML_CV",
+    "canonical_name": "Computer Vision & OpenCV",
+    "domain": "ai_ml",
+    "synonyms": [
+      "object detection / segmentation",
+      "ViT vision backbones",
+      "OpenCV image pipelines"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_3D_PERC",
+        "weight": 0.84
+      },
+      {
+        "target_id": "ML_PYTORCH",
+        "weight": 0.78
+      }
+    ]
+  },
+  "ML_3D_PERC": {
+    "canonical_id": "ML_3D_PERC",
+    "canonical_name": "3D Perception & Sensor Fusion",
+    "domain": "ai_ml",
+    "synonyms": [
+      "LiDAR-camera fusion",
+      "point-cloud detection",
+      "BEV perception"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_CV",
+        "weight": 0.84
+      },
+      {
+        "target_id": "ML_SLAM",
+        "weight": 0.8
+      }
+    ]
+  },
+  "ML_TENSORRT": {
+    "canonical_id": "ML_TENSORRT",
+    "canonical_name": "ONNX & TensorRT Optimization",
+    "domain": "ai_ml",
+    "synonyms": [
+      "INT8 quantization",
+      "edge model compilation",
+      "TensorRT deployment"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_VLLM",
+        "weight": 0.78
+      },
+      {
+        "target_id": "ML_CUDA",
+        "weight": 0.76
+      }
+    ]
+  },
+  "ML_CPP_ML": {
+    "canonical_id": "ML_CPP_ML",
+    "canonical_name": "C++ ML Runtime Engineering",
+    "domain": "ai_ml",
+    "synonyms": [
+      "low-latency C++ inference",
+      "LibTorch C++",
+      "real-time robotics C++"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_TENSORRT",
+        "weight": 0.74
+      },
+      {
+        "target_id": "ML_SLAM",
+        "weight": 0.7
+      }
+    ]
+  },
+  "ML_SLAM": {
+    "canonical_id": "ML_SLAM",
+    "canonical_name": "SLAM & Localization",
+    "domain": "ai_ml",
+    "synonyms": [
+      "visual-inertial odometry",
+      "sensor calibration",
+      "robot state estimation"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_3D_PERC",
+        "weight": 0.8
+      },
+      {
+        "target_id": "ML_CPP_ML",
+        "weight": 0.7
+      }
+    ]
+  },
+  "ML_KUBEFLOW": {
+    "canonical_id": "ML_KUBEFLOW",
+    "canonical_name": "Kubeflow & ML Pipelines",
+    "domain": "ai_ml",
+    "synonyms": [
+      "Airflow/Kubeflow DAGs",
+      "Kubernetes ML orchestration",
+      "automated retraining"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_MLFLOW",
+        "weight": 0.8
+      },
+      {
+        "target_id": "ML_FEAST",
+        "weight": 0.74
+      }
+    ]
+  },
+  "ML_MLFLOW": {
+    "canonical_id": "ML_MLFLOW",
+    "canonical_name": "MLflow & Model Registry",
+    "domain": "ai_ml",
+    "synonyms": [
+      "experiment tracking",
+      "model lineage & governance",
+      "Weights & Biases / MLflow"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_KUBEFLOW",
+        "weight": 0.8
+      },
+      {
+        "target_id": "ML_EVALS",
+        "weight": 0.68
+      }
+    ]
+  },
+  "ML_FEAST": {
+    "canonical_id": "ML_FEAST",
+    "canonical_name": "Feature Stores (Feast/Tecton)",
+    "domain": "ai_ml",
+    "synonyms": [
+      "online/offline feature parity",
+      "Redis feature serving",
+      "streaming features"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_SPARK",
+        "weight": 0.76
+      },
+      {
+        "target_id": "ML_FE",
+        "weight": 0.78
+      }
+    ]
+  },
+  "ML_RAY": {
+    "canonical_id": "ML_RAY",
+    "canonical_name": "Ray Distributed Compute",
+    "domain": "ai_ml",
+    "synonyms": [
+      "Ray Train/Serve",
+      "distributed Python scaling",
+      "GPU cluster scheduling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_DIST_TRAIN",
+        "weight": 0.74
+      },
+      {
+        "target_id": "ML_SPARK",
+        "weight": 0.72
+      }
+    ]
+  },
+  "ML_SPARK": {
+    "canonical_id": "ML_SPARK",
+    "canonical_name": "Apache Spark / PySpark",
+    "domain": "ai_ml",
+    "synonyms": [
+      "large-scale ETL",
+      "distributed feature pipelines",
+      "Databricks Spark"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_FEAST",
+        "weight": 0.76
+      },
+      {
+        "target_id": "ML_FE",
+        "weight": 0.74
+      }
+    ]
+  },
+  "ML_LTR": {
+    "canonical_id": "ML_LTR",
+    "canonical_name": "Learning-to-Rank (LambdaMART)",
+    "domain": "ai_ml",
+    "synonyms": [
+      "pairwise/listwise ranking",
+      "NDCG optimization",
+      "search & match ranking"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_TWOTOWER",
+        "weight": 0.85
+      },
+      {
+        "target_id": "ML_XGB",
+        "weight": 0.84
+      }
+    ]
+  },
+  "ML_TWOTOWER": {
+    "canonical_id": "ML_TWOTOWER",
+    "canonical_name": "Two-Tower & Contrastive Retrieval",
+    "domain": "ai_ml",
+    "synonyms": [
+      "bi-encoder matching",
+      "hard-negative mining",
+      "ANN vector search (FAISS)"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_LTR",
+        "weight": 0.85
+      },
+      {
+        "target_id": "ML_RAG",
+        "weight": 0.82
+      }
+    ]
+  },
+  "ML_XGB": {
+    "canonical_id": "ML_XGB",
+    "canonical_name": "XGBoost / LightGBM",
+    "domain": "ai_ml",
+    "synonyms": [
+      "gradient boosted trees",
+      "tabular ML modeling",
+      "SHAP explainability"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_LTR",
+        "weight": 0.84
+      },
+      {
+        "target_id": "ML_FE",
+        "weight": 0.82
+      }
+    ]
+  },
+  "ML_ABTEST": {
+    "canonical_id": "ML_ABTEST",
+    "canonical_name": "A/B Testing & Experimentation",
+    "domain": "ai_ml",
+    "synonyms": [
+      "causal inference",
+      "online interleaving",
+      "power analysis"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_EVALS",
+        "weight": 0.76
+      },
+      {
+        "target_id": "ML_LTR",
+        "weight": 0.7
+      }
+    ]
+  },
+  "ML_FE": {
+    "canonical_id": "ML_FE",
+    "canonical_name": "Feature Engineering & SQL",
+    "domain": "ai_ml",
+    "synonyms": [
+      "behavioral feature design",
+      "graph/temporal features",
+      "Snowflake/BigQuery SQL"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "ML_XGB",
+        "weight": 0.82
+      },
+      {
+        "target_id": "ML_FEAST",
+        "weight": 0.78
+      }
+    ]
+  },
+  "SLS_MEDDPICC": {
+    "canonical_id": "SLS_MEDDPICC",
+    "canonical_name": "MEDDPICC Qualification",
+    "domain": "sales",
+    "synonyms": [
+      "MEDDIC/MEDDPICC",
+      "enterprise deal qualification",
+      "value-based enterprise selling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_CSUITE",
+        "weight": 0.8
+      },
+      {
+        "target_id": "SLS_ENT_ACV",
+        "weight": 0.82
+      }
+    ]
+  },
+  "SLS_CSUITE": {
+    "canonical_id": "SLS_CSUITE",
+    "canonical_name": "C-Suite Multi-Threading",
+    "domain": "sales",
+    "synonyms": [
+      "executive stakeholder alignment",
+      "VP/CxO selling",
+      "economic buyer engagement"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_MEDDPICC",
+        "weight": 0.8
+      },
+      {
+        "target_id": "SLS_NEGOT",
+        "weight": 0.76
+      }
+    ]
+  },
+  "SLS_ENT_ACV": {
+    "canonical_id": "SLS_ENT_ACV",
+    "canonical_name": "Enterprise $500K+ ACV Closing",
+    "domain": "sales",
+    "synonyms": [
+      "strategic large-deal closing",
+      "multi-year SaaS contracts",
+      "complex 9-month sales cycles"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_MEDDPICC",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_PROCURE",
+        "weight": 0.8
+      }
+    ]
+  },
+  "SLS_PROCURE": {
+    "canonical_id": "SLS_PROCURE",
+    "canonical_name": "Procurement & Legal Redlines",
+    "domain": "sales",
+    "synonyms": [
+      "MSA/DPA negotiation",
+      "enterprise RFP management",
+      "security/legal deal desk"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_NEGOT",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_ENT_ACV",
+        "weight": 0.8
+      }
+    ]
+  },
+  "SLS_SFDC": {
+    "canonical_id": "SLS_SFDC",
+    "canonical_name": "Salesforce CRM",
+    "domain": "sales",
+    "synonyms": [
+      "SFDC pipeline hygiene",
+      "Salesforce forecasting",
+      "CRM opportunity management"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_HUBSPOT",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_FORECAST",
+        "weight": 0.76
+      }
+    ]
+  },
+  "SLS_NEGOT": {
+    "canonical_id": "SLS_NEGOT",
+    "canonical_name": "Commercial Negotiation",
+    "domain": "sales",
+    "synonyms": [
+      "pricing & discount governance",
+      "contract renewal negotiation",
+      "multi-year uplift structuring"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_PROCURE",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_REVSHARE",
+        "weight": 0.72
+      }
+    ]
+  },
+  "SLS_FORECAST": {
+    "canonical_id": "SLS_FORECAST",
+    "canonical_name": "Pipeline & Revenue Forecasting",
+    "domain": "sales",
+    "synonyms": [
+      "commit/best-case forecasting",
+      "territory capacity planning",
+      "stage-conversion analytics"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_SFDC",
+        "weight": 0.76
+      },
+      {
+        "target_id": "SLS_QUOTA",
+        "weight": 0.74
+      }
+    ]
+  },
+  "SLS_VELOCITY": {
+    "canonical_id": "SLS_VELOCITY",
+    "canonical_name": "High-Velocity Closing",
+    "domain": "sales",
+    "synonyms": [
+      "transactional SMB/MM sales",
+      "short-cycle closing",
+      "high-volume full-cycle sales"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_DEMO",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_QUOTA",
+        "weight": 0.8
+      }
+    ]
+  },
+  "SLS_OUTBOUND": {
+    "canonical_id": "SLS_OUTBOUND",
+    "canonical_name": "Outbound Prospecting",
+    "domain": "sales",
+    "synonyms": [
+      "cold outreach cadences",
+      "Outreach/Salesloft sequences",
+      "self-sourced pipeline"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_VELOCITY",
+        "weight": 0.76
+      },
+      {
+        "target_id": "SLS_DEMO",
+        "weight": 0.72
+      }
+    ]
+  },
+  "SLS_DEMO": {
+    "canonical_id": "SLS_DEMO",
+    "canonical_name": "Product Discovery & Demos",
+    "domain": "sales",
+    "synonyms": [
+      "consultative product demos",
+      "pain-point discovery",
+      "demo-to-close execution"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_VELOCITY",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_DISC_TECH",
+        "weight": 0.72
+      }
+    ]
+  },
+  "SLS_HUBSPOT": {
+    "canonical_id": "SLS_HUBSPOT",
+    "canonical_name": "HubSpot CRM",
+    "domain": "sales",
+    "synonyms": [
+      "HubSpot Sales Hub",
+      "SMB CRM automation",
+      "inbound lead routing"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_SFDC",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_OUTBOUND",
+        "weight": 0.68
+      }
+    ]
+  },
+  "SLS_QUOTA": {
+    "canonical_id": "SLS_QUOTA",
+    "canonical_name": "Consistent Quota Attainment",
+    "domain": "sales",
+    "synonyms": [
+      "100%+ President's Club attainment",
+      "monthly/quarterly quota carrying"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_VELOCITY",
+        "weight": 0.8
+      },
+      {
+        "target_id": "SLS_FORECAST",
+        "weight": 0.74
+      }
+    ]
+  },
+  "SLS_DISC_TECH": {
+    "canonical_id": "SLS_DISC_TECH",
+    "canonical_name": "Technical Discovery",
+    "domain": "sales",
+    "synonyms": [
+      "architecture qualification",
+      "pre-sales systems discovery",
+      "customer requirements scoping"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_POC",
+        "weight": 0.85
+      },
+      {
+        "target_id": "SLS_API_DEMO",
+        "weight": 0.8
+      }
+    ]
+  },
+  "SLS_POC": {
+    "canonical_id": "SLS_POC",
+    "canonical_name": "Proof-of-Concept (PoC) Delivery",
+    "domain": "sales",
+    "synonyms": [
+      "technical pilot execution",
+      "success-criteria validation",
+      "hands-on buyer trials"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_DISC_TECH",
+        "weight": 0.85
+      },
+      {
+        "target_id": "SLS_API_DEMO",
+        "weight": 0.82
+      }
+    ]
+  },
+  "SLS_API_DEMO": {
+    "canonical_id": "SLS_API_DEMO",
+    "canonical_name": "API & Integration Demos",
+    "domain": "sales",
+    "synonyms": [
+      "REST/Webhook prototyping",
+      "custom technical demos",
+      "cloud architecture walkthroughs"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_POC",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_SEC_Q",
+        "weight": 0.7
+      }
+    ]
+  },
+  "SLS_SEC_Q": {
+    "canonical_id": "SLS_SEC_Q",
+    "canonical_name": "RFP & InfoSec Questionnaires",
+    "domain": "sales",
+    "synonyms": [
+      "SOC2/ISO security reviews",
+      "technical RFP authoring",
+      "enterprise compliance defense"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_PROCURE",
+        "weight": 0.68
+      },
+      {
+        "target_id": "SLS_DISC_TECH",
+        "weight": 0.72
+      }
+    ]
+  },
+  "SLS_PARTNER": {
+    "canonical_id": "SLS_PARTNER",
+    "canonical_name": "Channel & GSI Alliances",
+    "domain": "sales",
+    "synonyms": [
+      "system integrator partnerships",
+      "cloud hyperscaler alliances",
+      "partner ecosystem building"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_COSELL",
+        "weight": 0.86
+      },
+      {
+        "target_id": "SLS_GTM",
+        "weight": 0.82
+      }
+    ]
+  },
+  "SLS_COSELL": {
+    "canonical_id": "SLS_COSELL",
+    "canonical_name": "Co-Selling & Marketplace Deals",
+    "domain": "sales",
+    "synonyms": [
+      "AWS/GCP/Azure co-sell",
+      "joint field selling",
+      "partner-sourced pipeline"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_PARTNER",
+        "weight": 0.86
+      },
+      {
+        "target_id": "SLS_REVSHARE",
+        "weight": 0.78
+      }
+    ]
+  },
+  "SLS_GTM": {
+    "canonical_id": "SLS_GTM",
+    "canonical_name": "Joint Go-To-Market (GTM)",
+    "domain": "sales",
+    "synonyms": [
+      "partner enablement programs",
+      "co-marketing & GTM launches",
+      "channel strategy"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_PARTNER",
+        "weight": 0.82
+      },
+      {
+        "target_id": "SLS_COSELL",
+        "weight": 0.78
+      }
+    ]
+  },
+  "SLS_REVSHARE": {
+    "canonical_id": "SLS_REVSHARE",
+    "canonical_name": "Reseller & Rev-Share Structuring",
+    "domain": "sales",
+    "synonyms": [
+      "channel commercial terms",
+      "OEM/reseller agreements",
+      "partner margin modeling"
+    ],
+    "transferable_to": [
+      {
+        "target_id": "SLS_NEGOT",
+        "weight": 0.74
+      },
+      {
+        "target_id": "SLS_COSELL",
+        "weight": 0.78
+      }
+    ]
+  }
+}

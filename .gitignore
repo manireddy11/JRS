@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+
+# SQLite databases and FAISS stores
+artifacts/
+faiss_store/
+*.db
+*.sqlite
+
+# npm packages (can be reinstalled with npm install)
+frontend/node_modules/
+
+# Python cache
+__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Kaggle cache
+.cache/
+
+# Next.js build output
+frontend/.next/
+
+# Environment variables (if any)
+.env*
