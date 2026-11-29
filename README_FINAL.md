@@ -3,6 +3,7 @@
 ## Status: ALL TESTS PASSED ✅
 
 
+
 <div align="center">
 
   # JRS
@@ -10,15 +11,21 @@
 
   <br />
 
-  <img src="https://githubusercontent.com" alt="JRS Hero Preview 1" width="85%" />
+  <img src="./Screenshot%202026-11-29%20214324.png" alt="JRS Hero Preview 1" width="85%" />
 
   <br /><br />
 
-  <img src="https://githubusercontent.com" alt="JRS Hero Preview 2" width="85%" />
+  <img src="./Screenshot%202026-11-29%20214346.png" alt="JRS Hero Preview 2" width="85%" />
 
 </div>
 
----
+
+
+<div align="center">
+
+  # JRS
+  **A brief one-line description of what your project does.**
+
 
 ## Features
 * Feature 1
