@@ -1,12 +1,12 @@
-# JRS — Job Recommendation System
 
-**A privacy-first, explainable recruitment platform powered by local AI.**
 
 <div align="center">
 
 # JRS — Job Recommendation System
 
-**A privacy-first, explainable recruitment platform powered by local AI.**
+**BM25 Retrieval · FAISS Vector Search · Sentence Transformers · 
+Knowledge Graph · NetworkX · SQLite FTS5 · RRF Fusion · 
+Skill Ontology · Explainable Reranking · Local AI · Zero Cloud APIs**
 
 <!-- Frontend -->
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)](https://nextjs.org)
@@ -43,9 +43,7 @@
 
 <div align="center">
 
-  # JRS
-  **A brief one-line description of what your project does.**
-
+ 
   <br />
 
   <img src="./Screenshot%202026-11-29%20214324.png" alt="JRS Hero Preview 1" width="85%" />
